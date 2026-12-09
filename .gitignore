@@ -1,0 +1,25 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend dependencies and builds
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# Temporary uploads, logs, and OS files
+tmp/
+uploads/
+*.log
+.DS_Store
+Thumbs.db
